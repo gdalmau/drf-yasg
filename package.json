@@ -1,7 +1,7 @@
 {
   "name": "drf_yasg2",
   "dependencies": {
-    "redoc": "^2.0.0-rc.40",
+    "redoc": "^2.5.2",
     "swagger-ui-dist": "^3.35.1"
   },
   "repository": {
